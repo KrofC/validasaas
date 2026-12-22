@@ -6,8 +6,8 @@ from supabase import create_client, Client
 st.set_page_config(page_title="ValidaSaaS - Controle de Vencimentos", page_icon="🛒", layout="wide")
 
 # --- CONEXÃO COM O SUPABASE ---
-SUPABASE_URL = "https://" + "pnmerwzezszhmhzbtbts" + ".supabase.co"
-SUPABASE_KEY = "sb_publishable_Ix9jjpiM-wq8dMAD_QA8uw__AH06UzE"
+SUPABASE_URL = st.secrets["SUPABASE_URL"]
+SUPABASE_KEY = st.secrets["SUPABASE_KEY"]
 
 @st.cache_resource
 def init_connection() -> Client:
